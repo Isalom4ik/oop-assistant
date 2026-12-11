@@ -1,0 +1,24 @@
+{
+  "categories": {
+    "food": { "title": "Еда", "color": "#f7ebcc" },
+    "drink": { "title": "Питьё", "color": "#dbe9f5" },
+    "toys": { "title": "Игрушки", "color": "#f6dde8" },
+    "actions": { "title": "Действия", "color": "#d6efe8" },
+    "feelings": { "title": "Чувства", "color": "#f7ebcc" },
+    "people": { "title": "Люди", "color": "#dbe9f5" }
+  },
+  "words": [
+    { "id": "eat", "text": "есть", "emoji": "🍎", "category": "food", "image": "/pecs/arasaac/eat.png" },
+    { "id": "drink", "text": "пить", "emoji": "💧", "category": "drink", "image": "/pecs/arasaac/drink.png" },
+    { "id": "more", "text": "ещё", "emoji": "➕", "category": "actions", "image": "/pecs/arasaac/more.png" },
+    { "id": "stop", "text": "стоп", "emoji": "✋", "category": "actions", "image": "/pecs/arasaac/stop.png" },
+    { "id": "want", "text": "хочу", "emoji": "🙏", "category": "actions", "image": "/pecs/arasaac/want.png" },
+    { "id": "play", "text": "играть", "emoji": "🧸", "category": "actions", "image": "/pecs/arasaac/play.png" },
+    { "id": "tired", "text": "устал", "emoji": "😴", "category": "feelings", "image": "/pecs/arasaac/tired.png" },
+    { "id": "angry", "text": "злиться", "emoji": "😠", "category": "feelings", "image": "/pecs/arasaac/angry.png" },
+    { "id": "happy", "text": "радостно", "emoji": "😊", "category": "feelings", "image": "/pecs/arasaac/happy.png" },
+    { "id": "mom", "text": "мама", "emoji": "👩", "category": "people", "image": "/pecs/arasaac/mom.png" },
+    { "id": "dad", "text": "папа", "emoji": "👨", "category": "people", "image": "/pecs/arasaac/dad.png" },
+    { "id": "help", "text": "помоги", "emoji": "🆘", "category": "actions", "image": "/pecs/arasaac/help.png" }
+  ]
+}
